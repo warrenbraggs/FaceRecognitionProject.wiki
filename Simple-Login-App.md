@@ -48,6 +48,13 @@ Once you've set these up, you can launch your app on an Android Virtual Device b
 <p>Run npm install react_navigation<br></p>
 <p>Run npm install firebase <br></p>
 
+## ImagePicker
+
+Getting Started with ImagePicker to get access to mobile's camera.
+
+yarn add react-native-image-picker
+react-native link react-native-image-picker
+
 ## API
 
 We used <a href="https://www.faceplusplus.com/face-comparing/">Face++ Api</a> to compare the faces. Check the likelihood that two faces belong to the same person. You will get a confidence score and thresholds to evaluate the similarity. If the comparison is positive, confidence point > 90, you can access to profile.
