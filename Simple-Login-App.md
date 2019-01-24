@@ -52,8 +52,8 @@ Once you've set these up, you can launch your app on an Android Virtual Device b
 
 Getting Started with ImagePicker to get access to mobile's camera.
 
-yarn add react-native-image-picker
-react-native link react-native-image-picker
+<p>yarn add react-native-image-picker</p>
+<p>react-native link react-native-image-picker</p>
 
 ## API
 
