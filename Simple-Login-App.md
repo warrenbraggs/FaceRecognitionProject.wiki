@@ -4,7 +4,7 @@ Welcome to the FaceRecognitionProject!
 
 Simple Login App based on Email & Face Recognition. This app let you create an account with the common registration by email and password and then you can register your face too. In this way you can authenticate your identity with username and face recognition.
 
-![]/Users/fede/Desktop/Screens/Simulator Screen Shot - iPhone XR - 2019-01-23 at 20.56.19.png
+![simulator screen shot - iphone xr - 2019-01-23 at 20 56 19](https://user-images.githubusercontent.com/36692379/51669257-66c8d680-1fc4-11e9-8cbc-e52d7028d5af.png)
 /Users/fede/Desktop/Screens/Simulator Screen Shot - iPhone XR - 2019-01-23 at 20.56.37.png
 /Users/fede/Desktop/Screens/Simulator Screen Shot - iPhone XR - 2019-01-23 at 20.57.05.png
 /Users/fede/Desktop/Screens/Simulator Screen Shot - iPhone XR - 2019-01-23 at 20.57.26.png
