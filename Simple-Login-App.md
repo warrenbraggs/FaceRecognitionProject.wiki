@@ -5,3 +5,5 @@ Simple Login App based on Email & Face Recognition. This app let you create an a
 ### Development language
 * React Native
 * Firebase for backend
+
+
