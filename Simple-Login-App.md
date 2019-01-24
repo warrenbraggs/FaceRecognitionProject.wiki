@@ -36,6 +36,9 @@ Once you've set these up, you can launch your app on an Android Virtual Device b
 <p>Run npm install react_navigation<br></p>
 <p>Run npm install firebase <br></p>
 
+## API
+
+We used <a href="https://www.faceplusplus.com">Face++ Api</a> to compare the faces. If the comparison is positive, confidence point > 90, 
 
 
 
