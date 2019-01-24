@@ -1,3 +1,4 @@
+![](https://www.thegreatapps.com/application/upload/Apps/2016/09/hi-security-antivirus-and-applock-105.png)
 Welcome to the FaceRecognitionProject!
 
 Simple Login App based on Email & Face Recognition. This app let you create an account with the common registration by email and password and then you can register your face too. In this way you can authenticate your identity with username and face recognition.
@@ -24,7 +25,8 @@ Assuming that you have <a href="https://nodejs.org/en/download/">Node</a> instal
 npm install -g expo-cli
 
 Install the Expo client app on your iOS or Android phone and connect to the same wireless network as your computer. On Android, use the Expo app to scan the QR code from your terminal to open your project. On iOS, follow on-screen instructions to get a link.
-![](https://www.thegreatapps.com/application/upload/Apps/2016/09/hi-security-antivirus-and-applock-105.png)
+
+
 Expo CLI makes it really easy to run your React Native app on a physical device without setting up a development environment. If you want to run your app on the iOS Simulator or an Android Virtual Device, please refer to the instructions for building projects with native code to learn how to install Xcode and set up your Android development environment.
 
 Once you've set these up, you can launch your app on an Android Virtual Device by running npm run android, or on the iOS Simulator by running npm run ios (macOS only).
