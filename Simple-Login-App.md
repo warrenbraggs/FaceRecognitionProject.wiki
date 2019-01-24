@@ -20,9 +20,14 @@ Simple Login App based on Email & Face Recognition. This app let you create an a
 * Firebase for backend
 
 ## Instruction to run this Project 
+Assuming that you have Node installed, you can use npm to install the Expo CLI command line utility:
+npm install -g expo-cli
+
 <p>Run npm install<br></p>
 <p>Run npm install react_navigation<br></p>
 <p>Run npm install firebase <br></p>
+
+
 
 
 # Configure config.js - Add your firebase app config keys
