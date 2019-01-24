@@ -42,7 +42,9 @@ We used <a href="https://www.faceplusplus.com/face-comparing/">Face++ Api</a> to
 
 
 
-# Configure config.js - Add your firebase app config keys
+## Firebase Configuration 
+Add your firebase's keys into firebase.js
+
 <p>export const firebaseConfig = {<br></p>
 <p>  apiKey: '',<br></p>
  <p> authDomain: '',<br></p>
@@ -52,4 +54,6 @@ We used <a href="https://www.faceplusplus.com/face-comparing/">Face++ Api</a> to
  <p> messagingSenderId: ''<br></p>
 <p>};<br></p>
 
-# That's all you need!
+
+
+## That's all you need!
